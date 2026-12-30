@@ -1,7 +1,7 @@
 "use client";
 import { useEffect } from "react";
 import { Mic, Server, ShieldCheck, X } from "lucide-react";
-import { YOUTUBE_URL } from "../lib/site.js";
+import { YOUTUBE_URL } from "../libs/site.js";
 
 function Block({ icon: Icon, title, children }) {
   return (

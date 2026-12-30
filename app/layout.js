@@ -1,6 +1,6 @@
 import "./globals.css";
-import { FAQS } from "../lib/faq-data.js";
-import { GITHUB_URL, SITE_URL, YOUTUBE_URL } from "../lib/site.js";
+import { FAQS } from "../libs/faq-data.js";
+import { GITHUB_URL, SITE_URL, YOUTUBE_URL } from "../libs/site.js";
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
