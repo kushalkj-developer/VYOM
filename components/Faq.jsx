@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
-import { FAQS } from "../lib/faq-data.js";
+import { FAQS } from "../libs/faq-data.js";
 import Reveal from "./Reveal.jsx";
 import SectionHead from "./SectionHead.jsx";
 

@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import { AtSign, Brain, Cloud, FolderGit2, MonitorPlay } from "lucide-react";
-import { GITHUB_URL, YOUTUBE_URL } from "../lib/site.js";
+import { GITHUB_URL, YOUTUBE_URL } from "../libs/site.js";
 import PrivacyModal from "./PrivacyModal.jsx";
 
 const COLS = [

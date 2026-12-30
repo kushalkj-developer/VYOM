@@ -4,7 +4,7 @@ import { MonitorPlay, Play } from "lucide-react";
 import Reveal from "./Reveal.jsx";
 import SectionHead from "./SectionHead.jsx";
 import SpotlightCard from "./SpotlightCard.jsx";
-import { YOUTUBE_URL } from "../lib/site.js";
+import { YOUTUBE_URL } from "../libs/site.js";
 
 // 8 sparks flying outward at different angles
 const SPARKS = [
